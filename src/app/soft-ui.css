@@ -86,6 +86,8 @@ button:not(:disabled):active{transform:scale(.98)}
 .session-summary strong{font-size:30px;letter-spacing:-1px}
 .error-item{padding:12px 0;border-top:1px solid var(--line)}
 .error-item p{margin:5px 0;font-size:14px}
+.overview-calendar .calendar{margin-top:16px}
+.login-box button:disabled{cursor:wait;transform:none}
 @media(max-width:700px){
   .shell .logout{top:42px}
   .session-row{gap:8px}
