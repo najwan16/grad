@@ -140,3 +140,13 @@ button:not(:disabled):active{transform:scale(.98)}
   .login-box{margin:14px 14px 24px;padding:28px 20px 24px;border-radius:22px}
   .login-box h1{font-size:28px}
 }
+
+/* Login layout: center the cards and keep a soft white edge around the banner. */
+.login{align-items:center;padding:24px;gap:24px;background:#fff}
+.login-art{min-height:calc(100vh - 48px);height:calc(100vh - 48px);border:14px solid #fff;border-radius:34px;overflow:hidden;box-sizing:border-box;justify-content:center}
+.login-box{width:min(100%,520px);margin:0 auto;align-self:center;box-sizing:border-box}
+@media(max-width:700px){
+  .login{display:block;padding:0 0 18px}
+  .login-art{height:250px;min-height:250px;border:10px solid #fff;border-top:0;border-radius:0 0 30px 30px;padding:24px 20px;justify-content:flex-end}
+  .login-box{width:calc(100% - 28px);margin:14px auto 24px;padding:28px 20px 24px}
+}
