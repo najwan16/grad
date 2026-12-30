@@ -1,0 +1,3 @@
+import {server} from '@/lib/server'
+import {NextResponse} from 'next/server'
+export async function POST(req:Request){try{const {username,password}=await req.json();const u=String(username).trim().toLowerCase();const email=u==='najwan'?process.env.NAJWAN_AUTH_EMAIL:u==='nawwa'?process.env.NAWWA_AUTH_EMAIL:null;if(!email||typeof password!=='string'||!password)return NextResponse.json({error:'Username atau password salah.'},{status:401});const s=await server();const {error}=await s.auth.signInWithPassword({email,password});return error?NextResponse.json({error:'Username atau password salah.'},{status:401}):NextResponse.json({ok:true})}catch{return NextResponse.json({error:'Login belum dapat diproses.'},{status:503})}}
