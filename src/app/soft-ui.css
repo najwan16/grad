@@ -99,7 +99,10 @@ button:not(:disabled):active{transform:scale(.98)}
 .review-copy small{display:block;margin-top:5px}
 .correct-answer{color:#3b7a59}
 .overview-calendar .calendar{margin-top:16px}
-.login-box button:disabled{cursor:wait;transform:none}
+	.login-box button:disabled{cursor:wait;transform:none}
+	.workspace header .header-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
+	.shell .logout{position:static!important;inset:auto!important;z-index:auto;margin:0;min-height:40px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:0 5px 14px #263a5b12;white-space:nowrap}
+	.pink .header-actions .ghost{display:none}
 @media(max-width:700px){
   .shell .logout{top:42px}
   .session-row{gap:8px}
