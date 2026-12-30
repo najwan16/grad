@@ -56,7 +56,7 @@ button:not(:disabled):active{transform:scale(.98)}
   .pink nav button{flex:1;min-width:0;font-size:12px}
   .pink nav button:nth-child(2)::after{font-size:12px}
   .shell nav button.active{box-shadow:0 4px 12px #263a5b12}
-  .logout{position:absolute;right:6px;bottom:68px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:6px 9px;box-shadow:0 5px 14px #263a5b12}
+  .logout{position:fixed;top:12px;right:12px;bottom:auto;z-index:30;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:7px 11px;box-shadow:0 5px 14px #263a5b12}
   .workspace{padding:18px 12px 122px}
   .workspace header{align-items:flex-start;margin-bottom:16px}
   .workspace header .ghost{min-height:40px;padding:8px 10px}
@@ -99,6 +99,8 @@ button:not(:disabled):active{transform:scale(.98)}
   .login{display:block;background:#fffafd}
   .login-art{min-height:245px;padding:28px 22px 30px;justify-content:flex-end;gap:14px;border-radius:0 0 30px 30px}
   .login-art h1{font-size:35px;letter-spacing:-1.5px}
-  .login-box{margin:-20px 14px 24px;padding:30px 20px 24px;border-radius:22px}
+  .login{min-height:100dvh;padding-bottom:18px}
+  .login-art{min-height:220px;border-radius:0 0 24px 24px}
+  .login-box{margin:14px 14px 24px;padding:28px 20px 24px;border-radius:22px}
   .login-box h1{font-size:28px}
 }
