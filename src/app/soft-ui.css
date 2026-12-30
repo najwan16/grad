@@ -15,10 +15,11 @@ button:not(:disabled):active{transform:scale(.98)}
 .brand-mark{font-family:var(--font-ui);font-weight:800}
 .panel{box-shadow:0 8px 24px #27324d08;border-color:#ecebe7}
 .hero{box-shadow:0 10px 26px #27324d0b}
-.pink{--bg:#fff7fa;--surface:#fffdfd;--ink:#4b3040;--muted:#8d7180;--button:#b86686;--accent:#f9e5ed;--line:#f0dfe7;--hero:#f8e5ec;--nav:#fffafd}
+.pink{--bg:#fff4f8;--surface:#fffafd;--ink:#4b3040;--muted:#896576;--button:#ad5d7c;--accent:#f6d8e4;--line:#edcbd8;--hero:#f8dfe9;--nav:#fff7fb}
 .pink .hero{background:linear-gradient(135deg,#fcecf2,#f7dfe9)}
 .pink .panel{box-shadow:0 8px 24px #a65c7812}
 .pink .avatar{color:#74445a}
+.pink nav button.active{background:#f3cfdd;color:#643b4f}
 .pink .notification.unread{background:#fcecf2}
 .pink .hero-stat{background:#ffffff99}
 .shell nav button span{display:grid;place-items:center;width:22px;height:22px;font-size:0}
@@ -32,8 +33,9 @@ button:not(:disabled):active{transform:scale(.98)}
 .shell nav button:nth-child(7) span::before{mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M4 19V5M4 19h16M7 15l3-4 3 2 5-6'/%3E%3C/svg%3E");-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M4 19V5M4 19h16M7 15l3-4 3 2 5-6'/%3E%3C/svg%3E")}
 .shell nav button:nth-child(8) span::before{mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' d='M18 8a6 6 0 1 0 1.7 4.2M18 4v4h-4'/%3E%3C/svg%3E");-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' d='M18 8a6 6 0 1 0 1.7 4.2M18 4v4h-4'/%3E%3C/svg%3E")}
 .pink nav button:nth-child(3),.pink nav button:nth-child(4),.pink nav button:nth-child(5),.pink nav button:nth-child(6),.pink nav button:nth-child(8),.pink .workspace header>.ghost{display:none}
-.pink nav button:nth-child(2){font-size:0}
-.pink nav button:nth-child(2)::after{content:'Beri tugas';font-size:10px}
+.pink nav button:nth-child(7){order:2}
+.pink nav button:nth-child(2){order:3;font-size:0}
+.pink nav button:nth-child(2)::after{content:'Beri tugas';font-size:12px;font-weight:700;white-space:nowrap}
 .workspace{padding-top:clamp(22px,4vw,40px)}
 .workspace header{margin-bottom:20px}
 .workspace header h1{letter-spacing:-1.25px}
@@ -50,6 +52,8 @@ button:not(:disabled):active{transform:scale(.98)}
   .shell aside{padding:7px 5px 8px;background:color-mix(in srgb,var(--nav) 94%,transparent);backdrop-filter:blur(14px)}
   .shell nav{justify-content:space-around}
   .shell nav button{min-height:54px;min-width:58px;border-radius:12px}
+  .pink nav button{flex:1;min-width:0;font-size:12px}
+  .pink nav button:nth-child(2)::after{font-size:12px}
   .shell nav button.active{box-shadow:0 4px 12px #263a5b12}
   .logout{position:absolute;right:6px;bottom:68px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:6px 9px;box-shadow:0 5px 14px #263a5b12}
   .workspace{padding:18px 12px 122px}
