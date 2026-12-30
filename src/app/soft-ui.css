@@ -86,6 +86,18 @@ button:not(:disabled):active{transform:scale(.98)}
 .session-summary strong{font-size:30px;letter-spacing:-1px}
 .error-item{padding:12px 0;border-top:1px solid var(--line)}
 .error-item p{margin:5px 0;font-size:14px}
+.review-item{display:flex;gap:12px;padding:14px 10px;border-top:1px solid var(--line);transition:background .2s ease,transform .2s ease}
+.review-item:first-of-type{border-top:0}
+.review-item.correct{background:linear-gradient(90deg,#f1faf4,transparent);border-radius:10px}
+.review-item.wrong{background:linear-gradient(90deg,#fff4f6,transparent);border-radius:10px}
+.review-item:hover{transform:translateX(2px)}
+.review-status{width:28px;height:28px;display:grid;place-items:center;border-radius:50%;font-weight:800;flex:none}
+.review-item.correct .review-status{background:#dcefe3;color:#36805a}
+.review-item.wrong .review-status{background:#f8dfe6;color:#a74d6d}
+.review-copy{min-width:0}
+.review-copy p{margin:5px 0;font-size:14px}
+.review-copy small{display:block;margin-top:5px}
+.correct-answer{color:#3b7a59}
 .overview-calendar .calendar{margin-top:16px}
 .login-box button:disabled{cursor:wait;transform:none}
 @media(max-width:700px){
