@@ -1,4 +1,5 @@
 :root{--font-ui:var(--font-plus-jakarta),ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.brand-mark{display:none!important}
 body{font-family:var(--font-ui);background:#f8f7f4;color:#172644;-webkit-font-smoothing:antialiased}
 button,input,select,textarea{font-family:inherit}
 button{min-height:44px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
